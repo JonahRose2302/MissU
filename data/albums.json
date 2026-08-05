@@ -1,0 +1,142 @@
+{
+  "albums": [
+    {
+      "id": "erinnerungen",
+      "title": "Unsere Erinnerungen 💕",
+      "cover": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/cover.webp",
+      "photos": [
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/20260726_190224-COLLAGE.webp",
+          "caption": "BEEESSSTE transition EVER"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/44389.webp",
+          "caption": "schönster Moment auf der Klassenfahrt"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/IMG-20241130-WA0007.webp",
+          "caption": "unser Allererstes Foto zusammen <3"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/IMG-20250309-WA0002.webp",
+          "caption": "Geburtstag von Clara"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/IMG-20250630-WA0003.webp",
+          "caption": "küüüüsschen"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/IMG-20250817-WA0039.webp",
+          "caption": "ich hasse schwarzer peter"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/IMG-20250821-WA0067.webp",
+          "caption": "das foto heisst: WA0067, SIX SEVEEEEN"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/IMG-20250821-WA0153.webp",
+          "caption": "Hoolllland 001"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/IMG-20250912-WA0003.webp",
+          "caption": "Beachhh"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/IMG-20251015-WA0002.webp",
+          "caption": "hübsche rücken"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/IMG-20251015-WA0003.webp",
+          "caption": "zugesurrt"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/original_ce382b03-9d25-4523-ba94-004076cf3827_PXL_20260208_174657943.webp",
+          "caption": "ich mag tops nur wenn ich sie von innen sehe"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/PXL_20251117_114245205.MP.webp",
+          "caption": "goofy ecke in der 1. Etage beim GOOOOOFY Erdkunde Raum xD"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/PXL_20251129_202618347.webp",
+          "caption": "PEACE LEUTE WAS GEHT AB"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/PXL_20251225_210445342.webp",
+          "caption": "slaayyy"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/PXL_20260126_121025814.webp",
+          "caption": "NaseNase"
+        },
+        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/PXL_20260126_130612179.webp",
+          "caption": "KopfKopf"
+        },
+                {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/PXL_20260206_225959236.webp",
+          "caption": "Dannncing"
+        },
+                {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/PXL_20260212_203604009.webp",
+          "caption": "Karnevalllll"
+        },
+                {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/PXL_20260214_124403942.webp",
+          "caption": "Viel zu große Brillen :)"
+        },
+                {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/PXL_20260425_144623471.webp",
+          "caption": "Große Münder"
+        },
+                {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/PXL_20260501_133800711.webp",
+          "caption": "Daniel Düsentrieb"
+        },
+                {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/PXL_20260516_121426198.webp",
+          "caption": "Legga Legga"
+        },
+                {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/PXL_20260518_085118279.webp",
+          "caption": "Eine ist eingepennt hihi"
+        },
+                {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/PXL_20260602_185450495.webp",
+          "caption": "so wunderschöne Blumen"
+        },
+                {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/PXL_20260723_161751722.webp",
+          "caption": "Urlaub mit dir ist wie das verweilen im Himmel"
+        },
+                {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/Snapchat-134035984.webp",
+          "caption": "Du Ei"
+        },
+                        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/Snapchat-1945594470.webp",
+          "caption": "verwirrt???"
+        },
+                        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/Snapchat-30086543.webp",
+          "caption": "Wuff"
+        },
+                        {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/Snapchat-379850175.webp",
+          "caption": "Zähnchen"
+        },
+                                {
+          "url": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/Memories/IMG-20250527-WA000499992.webp",
+          "caption": "selbst geschminkt bin ich wunderschön ;)"
+        }
+      ]
+    },
+    {
+      "id": "coming_soon",
+      "title": "coming soon",
+      "cover": "https://fcczhzlkexcadomzkhzb.supabase.co/storage/v1/object/public/fotos/coming%20soon/cover_coming_soon.webp",
+      "photos": []
+    }
+  ]
+
+}

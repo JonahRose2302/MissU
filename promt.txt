@@ -1,0 +1,21 @@
+ Quizz zum freischalten:
+	- Passwort (4 stellig), (30.11)
+	- Was ist meine hausnummer?, (13)
+	- [Bleichstraße?] [Bleichstraße!] [Bleichstraße.] (auswählen)
+	- wenn man eine pizza bei pizzeria am markt kauft, wie viel sollte man mit tringeld zusammen bezahlen? (19  €)
+	- 
+
+
+	- sptify
+	- Fotoalbum
+	- Insider Bibliotek
+	- YouTube
+	- 
+
+
+$**q+Bj9JBg%K#s
+
+Hallo. Meine freundin machtbald ein auslandsjahr in kanada. für ihre zeit dort möchte ich ihr eine kleine erinnerungs webseite basteln. die webseite soll für mobiltelefone im hochformat optimiert sein. sie soll folgenmdermaßen aufgebaut sein: um an die verschiedenen funktionen zu kommen muss man ersteinmal ein quizz machen. das quizz soll so aufgebaut sein dass immer eine frage mit textfeld oder auswahlmöglichkeiten auf der gesamten seite zu sehen sein soll. bevor man zu den fragen kommt, steeht ganz dick und groß auf dem bildschirm dass man erst beweisen muss dass man die richtige person ist. und mit einem "starten" button kommt man dann weiter zu den fragen. das quizz muss mahn nur machen wenn man das allererste mal auf die webseite geht. dann nie wieder. das sind die fragen: "Passort eingeben! (4-Stellig)" (antwort: 3011), "Was ist meine hasunummer?" (antwort: 13), "[Bleichstraße?] [Bleichstraße!] [Bleichstraße.] (hier nur die drei auswahlmöglichkeiten, das erste, also "Bleichstraße?" ist richtig), "wenn man eine pizza bei pizzeria am markt kauft, wie viel sollte man mit tringeld zusammen bezahlen? ( antwort: "19" (€) das € zeichen muss natürlich nicht eiengegeben werden, das stheht automatisch da) wenn man hier alle bestanden hat kommt man in die überischt, in der bis jetzt 4 verschiedenene aktionen machbar sind: Spotify (link zu einer playlist), Fotoalbum, Inside Bibliotek, YouTube. vielleicht kommen noch mehr sachen dazu, aber bis jetzt nur das. für spotify erstmal diesen link verwenden, der ändert sich aber noch: https://open.spotify.com/playlist/23zl0zrUmrPp0YcoDufurq?si=6bb021dbf602495f
+bei fotoalbum soll in einer schönen Album überischt verschiedenen alben zu sehen sein. für den anfang nur eins, dann sollen baer noch mehr alben dazukommen. in diesem album soll man die fotos sehen können, und sich erinnern. der platz ist nicht als speicher gedacht, also von dort kann man die bilder nicht runterladen, sondern wirklich nur ansehen. man soll die bilder in einer kachel ansicht serhen können, und wenn man auf eins drückt groß sehen, und mit wisch gesten auch weiter zum nächsten kommen. ich will die fotos über ein cloudstoage hosten und habe an Supabase gedacht, aber wenn du bessre lösungen hast sag mir das gerne. du musst mich sonst generell dadurch leiten wie ich das mit supabase zum beispiel löse.
+bei insider Bibliotek soll man auch in eine kachel überischt kommen in der vershciedene insider zu sehen sind. lege dafür in dem projekt bitte eine entsprechende datei an, in der ich die ganzen insider eintragen kann, und auch irgendwann mehr hinzufügen kann. (weiss nicht was man da für ein format nimmt, json, md oder was)
+Youtube ist ganz logisch, da soll man zu meinem youtube kanal kommen: https://www.youtube.com/@its_noxram

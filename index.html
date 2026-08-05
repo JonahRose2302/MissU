@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MissU</title>
+    <meta name="description" content="Eine Webseite voller Liebe und Erinnerungen 💕">
+    <meta name="theme-color" content="#fce4f3">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💕</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" aria-hidden="true">
+        <span class="heart">♥</span>
+        <span class="heart">💕</span>
+        <span class="heart">♥</span>
+        <span class="heart">💗</span>
+        <span class="heart">♥</span>
+        <span class="heart">💕</span>
+        <span class="heart">♥</span>
+        <span class="heart">💖</span>
+        <span class="heart">♥</span>
+        <span class="heart">💕</span>
+        <span class="heart">♥</span>
+        <span class="heart">💗</span>
+        <span class="heart">♥</span>
+        <span class="heart">💕</span>
+        <span class="heart">♥</span>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- QUIZ SCREEN                                  -->
+    <!-- ============================================ -->
+    <div id="quiz-screen" class="screen active">
+
+        <!-- Intro -->
+        <div id="quiz-intro" class="quiz-step active">
+            <div class="quiz-content">
+                <div class="quiz-emoji">🔒</div>
+                <h1 class="quiz-title-big">Halt, Stopp!</h1>
+                <p class="quiz-subtitle">Du musst erst beweisen,<br>dass du die Richtige bist! 💕</p>
+                <button id="quiz-start-btn" class="btn btn-primary btn-glow">Starten</button>
+            </div>
+        </div>
+
+        <!-- Q1: Passwort -->
+        <div id="quiz-q1" class="quiz-step">
+            <div class="quiz-content">
+                <div class="quiz-progress">1 / 4</div>
+                <h2 class="quiz-question">Passwort eingeben!</h2>
+                <p class="quiz-hint">(4-Stellig)</p>
+                <input type="text" id="q1-input" class="quiz-input" inputmode="numeric" maxlength="4" placeholder="••••" autocomplete="off">
+                <button class="btn btn-primary q-submit" data-question="1">Bestätigen 💕</button>
+            </div>
+        </div>
+
+        <!-- Q2: Hausnummer -->
+        <div id="quiz-q2" class="quiz-step">
+            <div class="quiz-content">
+                <div class="quiz-progress">2 / 4</div>
+                <h2 class="quiz-question">Was ist meine Hausnummer?</h2>
+                <input type="text" id="q2-input" class="quiz-input" inputmode="numeric" maxlength="4" placeholder="?" autocomplete="off">
+                <button class="btn btn-primary q-submit" data-question="2">Bestätigen 💕</button>
+            </div>
+        </div>
+
+        <!-- Q3: Straße (Auswahl) -->
+        <div id="quiz-q3" class="quiz-step">
+            <div class="quiz-content">
+                <div class="quiz-progress">3 / 4</div>
+                <h2 class="quiz-question">Welche Schreibweise<br>ist richtig?</h2>
+                <div class="choice-group">
+                    <button class="btn btn-choice" data-answer="Bleichstraße?">Bleichstraße?</button>
+                    <button class="btn btn-choice" data-answer="Bleichstraße!">Bleichstraße!</button>
+                    <button class="btn btn-choice" data-answer="Bleichstraße.">Bleichstraße.</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Q4: Pizza-Preis -->
+        <div id="quiz-q4" class="quiz-step">
+            <div class="quiz-content">
+                <div class="quiz-progress">4 / 4</div>
+                <h2 class="quiz-question">Wenn man eine Pizza bei Pizzeria am Markt kauft, wie viel sollte man mit Trinkgeld zusammen bezahlen?</h2>
+                <div class="input-with-unit">
+                    <input type="text" id="q4-input" class="quiz-input" inputmode="numeric" maxlength="3" placeholder="?" autocomplete="off">
+                    <span class="input-unit">€</span>
+                </div>
+                <button class="btn btn-primary q-submit" data-question="4">Bestätigen 💕</button>
+            </div>
+        </div>
+
+        <!-- Quiz Bestanden -->
+        <div id="quiz-success" class="quiz-step">
+            <div class="quiz-content">
+                <div class="quiz-emoji success-emoji">🥰</div>
+                <h1 class="quiz-title-big">Du bist es wirklich!</h1>
+                <p class="quiz-subtitle">Willkommen zurück, Schatz! 💕</p>
+                <button id="quiz-enter-btn" class="btn btn-primary btn-glow">Eintreten 💕</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- DASHBOARD SCREEN                             -->
+    <!-- ============================================ -->
+    <div id="dashboard-screen" class="screen">
+        <div class="screen-content center-content">
+            <h1 id="app-title" class="app-title">MissU</h1>
+            <p class="app-subtitle">Weil ich dich vermisse 💕</p>
+
+            <div class="dashboard-grid">
+                <a href="https://open.spotify.com/playlist/23zl0zrUmrPp0YcoDufurq?si=6bb021dbf602495f"
+                   target="_blank" rel="noopener"
+                   class="dash-card dash-spotify" id="dash-spotify">
+                    <div class="dash-icon">🎵</div>
+                    <div class="dash-label">Spotify</div>
+                    <div class="dash-desc">Unsere Playlist</div>
+                </a>
+
+                <div class="dash-card dash-album" id="dash-album">
+                    <div class="dash-icon">📸</div>
+                    <div class="dash-label">Fotoalbum</div>
+                    <div class="dash-desc">Erinnerungen</div>
+                </div>
+
+                <div class="dash-card dash-insider" id="dash-insider">
+                    <div class="dash-icon">📖</div>
+                    <div class="dash-label">Insider Bibliothek</div>
+                    <div class="dash-desc">Nur wir verstehen das</div>
+                </div>
+
+                <a href="https://www.youtube.com/@its_noxram"
+                   target="_blank" rel="noopener"
+                   class="dash-card dash-youtube" id="dash-youtube">
+                    <div class="dash-icon">🎬</div>
+                    <div class="dash-label">YouTube</div>
+                    <div class="dash-desc">Mein Kanal</div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- ALBUM OVERVIEW SCREEN                        -->
+    <!-- ============================================ -->
+    <div id="album-overview-screen" class="screen">
+        <div class="screen-content">
+            <div class="screen-header">
+                <button class="back-btn" data-target="dashboard" aria-label="Zurück">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <h2 class="screen-title">Fotoalbum 📸</h2>
+            </div>
+            <div id="album-grid" class="content-grid album-grid"></div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- ALBUM DETAIL SCREEN                          -->
+    <!-- ============================================ -->
+    <div id="album-detail-screen" class="screen">
+        <div class="screen-content">
+            <div class="screen-header">
+                <button class="back-btn" data-target="album-overview" aria-label="Zurück">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <h2 id="album-detail-title" class="screen-title"></h2>
+            </div>
+            <div id="photo-grid" class="content-grid photo-grid"></div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- INSIDER OVERVIEW SCREEN                      -->
+    <!-- ============================================ -->
+    <div id="insider-overview-screen" class="screen">
+        <div class="screen-content">
+            <div class="screen-header">
+                <button class="back-btn" data-target="dashboard" aria-label="Zurück">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <h2 class="screen-title">Insider Bibliothek 📖</h2>
+            </div>
+            <div id="insider-grid" class="content-grid insider-grid"></div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- PHOTO VIEWER OVERLAY                         -->
+    <!-- ============================================ -->
+    <div id="photo-viewer" class="overlay">
+        <button id="viewer-close" class="viewer-close-btn" aria-label="Schließen">✕</button>
+        <div id="viewer-container" class="viewer-container">
+            <img id="viewer-img" src="" alt="" draggable="false">
+        </div>
+        <p id="viewer-caption" class="viewer-caption"></p>
+        <div class="viewer-counter">
+            <span id="viewer-current">1</span> / <span id="viewer-total">1</span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/quiz.js"></script>
+    <script src="js/album.js"></script>
+    <script src="js/insiders.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
