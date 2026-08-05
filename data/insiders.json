@@ -2,24 +2,24 @@
   "insiders": [
     {
       "id": 1,
-      "title": "Beispiel-Insider #1",
-      "emoji": "😂",
-      "text": "Das ist ein Beispiel-Insider! Ersetze diesen Text mit eurem ersten Insider. Du kannst hier so viel schreiben wie du willst.",
-      "date": "2024-01-15"
+      "title": "Begrüßung",
+      "emoji": "🫂",
+      "text": "Maire: yo, wie wollen wir uns eigentlich begrüßen? Jonah: Poa gute Frage, sollen wir uns zur Begrüßung Umarmen? Maire: Neeee",
+      "date": "23.11.2024"
     },
     {
       "id": 2,
-      "title": "Beispiel-Insider #2",
-      "emoji": "🍕",
-      "text": "Noch ein Beispiel! Lösche die Beispiele und füge eure eigenen Insider hinzu. Einfach ein neues Objekt in die Liste einfügen.",
-      "date": "2024-03-20"
+      "title": "Adresse",
+      "emoji": "💀",
+      "text": "Freiligrathring 13",
+      "date": "21.07.2026"
     },
     {
       "id": 3,
-      "title": "So fügst du neue hinzu",
-      "emoji": "📝",
-      "text": "Kopiere einfach einen der Blöcke oben, ändere die id (muss eindeutig sein), den Titel, das Emoji, den Text und das Datum. Fertig!",
-      "date": "2024-06-01"
+      "title": "Englisch",
+      "emoji": "6️⃣",
+      "text": "Meine Füße sind WETTTT, Dry",
+      "date": "22.07.2026"
     }
   ]
 }
