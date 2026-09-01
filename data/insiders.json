@@ -5,21 +5,7 @@
       "title": "Und schon wieder am Handy nh...",
       "emoji": "📱",
       "text": "ich will einmal auf klo gehen, eine holt schneller ihr Handy an ihr Leib als ich schauen kann",
-      "date": "immer"
+      "date": "always"
     },
-    {
-      "id": 2,
-      "title": "",
-      "emoji": "🍕",
-      "text": "Noch ein Beispiel! Lösche die Beispiele und füge eure eigenen Insider hinzu. Einfach ein neues Objekt in die Liste einfügen.",
-      "date": "2024-03-20"
-    },
-    {
-      "id": 3,
-      "title": "So fügst du neue hinzu",
-      "emoji": "📝",
-      "text": "Kopiere einfach einen der Blöcke oben, ändere die id (muss eindeutig sein), den Titel, das Emoji, den Text und das Datum. Fertig!",
-      "date": "2024-06-01"
-    }
   ]
 }
